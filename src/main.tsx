@@ -66,7 +66,7 @@ function Home() {
         <p>{profile.about[0]}</p>
       </div>
       <div className="home-portrait-frame">
-        <img className="home-portrait" src="/images/siddharth-portrait.png" alt="Siddharth Iyer smiling against an orange background" width="1248" height="1041" />
+        <img className="home-portrait" src="/images/siddharth-portrait.webp" alt="Siddharth Iyer smiling in front of a tree, with a city in the background" width="1128" height="1102" />
       </div>
     </div>
     <div className="about">

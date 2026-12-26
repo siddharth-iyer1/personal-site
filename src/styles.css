@@ -23,7 +23,7 @@ main { padding: 38px 0 28px; outline: none; }
 .home-intro h1 { margin-bottom: 18px; }
 .home-intro p { margin-bottom: 0; }
 .home-portrait-frame { width: 135px; height: 150px; overflow: hidden; border-radius: 5px; }
-.home-portrait { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; transform: scale(1.35); transform-origin: 50% 25%; }
+.home-portrait { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 45% 50%; transform: scale(1.35); transform-origin: 45% 55%; }
 .eyebrow { text-transform: uppercase; color: #66735c; font-size: 10px; letter-spacing: 1.8px; font-weight: 600; margin: 0 0 8px; }
 h1 { font-size: clamp(28px, 5vw, 34px); line-height: 1.2; letter-spacing: -1px; font-weight: 550; margin: 0 0 10px; }
 .lead { color: #70736a; font-size: 17px; margin: 0; }

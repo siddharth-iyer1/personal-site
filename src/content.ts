@@ -8,7 +8,7 @@ export const profile = {
   resumeUrl: '/resume.pdf' as string | null,
   email: 'siddharth.iyer123@gmail.com',
   github: 'https://github.com/siddharth-iyer1',
-  linkedin: 'https://www.linkedin.com/in/siyer-ut/',
+  linkedin: 'https://www.linkedin.com/in/siddharthiyer2/',
 }
 
 export type ProjectImage = {
